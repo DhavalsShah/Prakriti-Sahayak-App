@@ -1,0 +1,1 @@
+-keep,allowobfuscation,allowshrinking class com.prakriti.sahayak.presentation.calculator.CalculatorViewModel

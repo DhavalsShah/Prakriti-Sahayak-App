@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.prakriti.sahayak.app-mergeReleaseResources-61:/values-v16/values-v16.xml",
+            "map": [
+                {
+                    "source": "/home/dhaval/.gradle/caches/8.14.4/transforms/cf0f59dcc42b7e151bfc1d30a2449e58/transformed/core-1.12.0/res/values-v16/values-v16.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "65",
+                        "endOffsets": "116"
+                    }
+                }
+            ]
+        }
+    ]
+}

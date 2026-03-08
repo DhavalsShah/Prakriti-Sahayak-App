@@ -1,0 +1,9 @@
+-keep,allowobfuscation,allowshrinking class com.prakriti.sahayak.presentation.calculator.CalculatorViewModel
+-keep,allowobfuscation,allowshrinking class com.prakriti.sahayak.presentation.calculator.CalculatorViewModel
+-keep,allowobfuscation,allowshrinking class com.prakriti.sahayak.presentation.timeline.TimelineViewModel
+-keep,allowobfuscation,allowshrinking class com.prakriti.sahayak.presentation.timeline.TimelineViewModel
+-keep,allowobfuscation,allowshrinking class com.prakriti.sahayak.presentation.ai.AIQueryViewModel
+-keep,allowobfuscation,allowshrinking class com.prakriti.sahayak.presentation.ai.AIQueryViewModel
+-keep,allowobfuscation,allowshrinking class com.prakriti.sahayak.presentation.onboarding.OnboardingViewModel
+-keep,allowobfuscation,allowshrinking class com.prakriti.sahayak.presentation.onboarding.OnboardingViewModel
+-keep,allowobfuscation,allowshrinking class com.prakriti.sahayak.presentation.tasks.DailyTasksViewModel

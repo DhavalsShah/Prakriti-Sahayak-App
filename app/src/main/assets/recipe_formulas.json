@@ -1,0 +1,17 @@
+{
+  "formulas": [
+    {
+      "id": "jeevamrut_standard",
+      "name": "Jeevamrut",
+      "targetAreaAcres": 1.0,
+      "ingredients": {
+        "cowDungKg": 10.0,
+        "cowUrineLiters": 10.0,
+        "jaggeryKg": 1.5,
+        "pulseFlourKg": 1.5,
+        "livingSoilKg": 0.5,
+        "waterLiters": 200.0
+      }
+    }
+  ]
+}

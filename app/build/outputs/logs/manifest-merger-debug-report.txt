@@ -1,0 +1,468 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /home/dhaval/Workspace/kiro/app/src/main/AndroidManifest.xml:2:1-33:12
+INJECTED from /home/dhaval/Workspace/kiro/app/src/main/AndroidManifest.xml:2:1-33:12
+INJECTED from /home/dhaval/Workspace/kiro/app/src/main/AndroidManifest.xml:2:1-33:12
+INJECTED from /home/dhaval/Workspace/kiro/app/src/main/AndroidManifest.xml:2:1-33:12
+MERGED from [com.google.android.gms:play-services-location:21.1.0] /home/dhaval/.gradle/caches/8.14.4/transforms/8bd78ec356f4f09eb1e597cd662f0963/transformed/play-services-location-21.1.0/AndroidManifest.xml:2:1-9:12
+MERGED from [com.google.android.gms:play-services-base:18.1.0] /home/dhaval/.gradle/caches/8.14.4/transforms/6f7d8137377de4762c7cb1dc88d1cb7c/transformed/play-services-base-18.1.0/AndroidManifest.xml:16:1-24:12
+MERGED from [com.google.android.gms:play-services-tasks:18.0.2] /home/dhaval/.gradle/caches/8.14.4/transforms/221ec04ec698bdaad30ff886f9adfa84/transformed/play-services-tasks-18.0.2/AndroidManifest.xml:2:1-6:12
+MERGED from [com.google.android.gms:play-services-basement:18.1.0] /home/dhaval/.gradle/caches/8.14.4/transforms/05d44d5f11c21ac6cec26c2ecba01474/transformed/play-services-basement-18.1.0/AndroidManifest.xml:16:1-26:12
+MERGED from [androidx.hilt:hilt-navigation-compose:1.2.0] /home/dhaval/.gradle/caches/8.14.4/transforms/4b9cdb7bc41af74c639bc427fa262deb/transformed/hilt-navigation-compose-1.2.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.hilt:hilt-navigation:1.2.0] /home/dhaval/.gradle/caches/8.14.4/transforms/69c88807e355912335c4a8561ef38142/transformed/hilt-navigation-1.2.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-common:2.7.7] /home/dhaval/.gradle/caches/8.14.4/transforms/c8069ed1f0b35fe9ad4dc34a55224927/transformed/navigation-common-2.7.7/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-runtime:2.7.7] /home/dhaval/.gradle/caches/8.14.4/transforms/0f9b5cef06a2cc19f48e516fb2f84e7f/transformed/navigation-runtime-2.7.7/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-common-ktx:2.7.7] /home/dhaval/.gradle/caches/8.14.4/transforms/d327189e6ccaaa0f9675bb9b48cb240c/transformed/navigation-common-ktx-2.7.7/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.7.7] /home/dhaval/.gradle/caches/8.14.4/transforms/9d846b7537aaab839de61df0901f30cf/transformed/navigation-runtime-ktx-2.7.7/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-compose:2.7.7] /home/dhaval/.gradle/caches/8.14.4/transforms/04197480407acd9c489579afff60bf59/transformed/navigation-compose-2.7.7/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.dagger:hilt-android:2.54] /home/dhaval/.gradle/caches/8.14.4/transforms/e82520dca7f38b3f0340dd7325b65592/transformed/hilt-android-2.54/AndroidManifest.xml:16:1-19:12
+MERGED from [androidx.fragment:fragment:1.5.1] /home/dhaval/.gradle/caches/8.14.4/transforms/f4b48ca393f1248b4dbff9ed402123a0/transformed/fragment-1.5.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.activity:activity:1.8.2] /home/dhaval/.gradle/caches/8.14.4/transforms/8809387dc3c64b617d6858b06a5be5b0/transformed/activity-1.8.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.activity:activity-ktx:1.8.2] /home/dhaval/.gradle/caches/8.14.4/transforms/f669a3dcb1b0c3a9e4e5c5bf39657902/transformed/activity-ktx-1.8.2/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material3:material3-android:1.2.1] /home/dhaval/.gradle/caches/8.14.4/transforms/a2c15f941fc1f419170610b9256274dd/transformed/material3-release/AndroidManifest.xml:17:1-22:12
+MERGED from [io.coil-kt:coil-compose:2.5.0] /home/dhaval/.gradle/caches/8.14.4/transforms/190dbbe2114cf20b2237a66ff1a62dcc/transformed/coil-compose-2.5.0/AndroidManifest.xml:2:1-7:12
+MERGED from [io.coil-kt:coil-compose-base:2.5.0] /home/dhaval/.gradle/caches/8.14.4/transforms/33872ee8ad15bc1994471f815bbddf3e/transformed/coil-compose-base-2.5.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-android:1.6.5] /home/dhaval/.gradle/caches/8.14.4/transforms/40bc7022ace12cf9bc1ab324c0a866e3/transformed/material-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-icons-core-android:1.6.5] /home/dhaval/.gradle/caches/8.14.4/transforms/4d003efd76779566e1c9d1d8bf2a2e22/transformed/material-icons-core-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-icons-extended-android:1.6.5] /home/dhaval/.gradle/caches/8.14.4/transforms/bd53e4fc7a2f5c18e3f49fd3501fc4dd/transformed/material-icons-extended-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-ripple-android:1.6.5] /home/dhaval/.gradle/caches/8.14.4/transforms/b467e8084bca9e39136405758d226996/transformed/material-ripple-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-core-android:1.6.5] /home/dhaval/.gradle/caches/8.14.4/transforms/61508f3ef19f0689095d25f28add66e6/transformed/animation-core-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-android:1.6.5] /home/dhaval/.gradle/caches/8.14.4/transforms/ea99faf6e990224a072065fc3189baf9/transformed/animation-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.6.5] /home/dhaval/.gradle/caches/8.14.4/transforms/12978a7f8478f75d60b014e3c6e207d3/transformed/foundation-layout-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-android:1.6.5] /home/dhaval/.gradle/caches/8.14.4/transforms/5cf48cb4a5bbd64be91dcc852f71c83d/transformed/foundation-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.6.5] /home/dhaval/.gradle/caches/8.14.4/transforms/97ae809a0c5f246608169059cdc83325/transformed/ui-tooling-data-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-unit-android:1.6.5] /home/dhaval/.gradle/caches/8.14.4/transforms/514d539de33001783d9f58774e5453ba/transformed/ui-unit-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-geometry-android:1.6.5] /home/dhaval/.gradle/caches/8.14.4/transforms/b518b4436178059dd6f8f407d90edcb9/transformed/ui-geometry-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-util-android:1.6.5] /home/dhaval/.gradle/caches/8.14.4/transforms/37f3ec8727b85b50558663a38780f926/transformed/ui-util-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-text-android:1.6.5] /home/dhaval/.gradle/caches/8.14.4/transforms/204cdbdc55b0c5763e65774617cf94c1/transformed/ui-text-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.6.5] /home/dhaval/.gradle/caches/8.14.4/transforms/1c97145b810bd3114d41cffb46e5bbf6/transformed/ui-tooling-preview-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.ui:ui-graphics-android:1.6.5] /home/dhaval/.gradle/caches/8.14.4/transforms/69b5c6018b326e4416cc48c0459a11d4/transformed/ui-graphics-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-android:1.6.5] /home/dhaval/.gradle/caches/8.14.4/transforms/ca7c58687de686fef6c418f576c4e135/transformed/ui-tooling-release/AndroidManifest.xml:17:1-28:12
+MERGED from [androidx.activity:activity-compose:1.8.2] /home/dhaval/.gradle/caches/8.14.4/transforms/bde2ccc0d561df23261906b48bbcd0fc/transformed/activity-compose-1.8.2/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.loader:loader:1.0.0] /home/dhaval/.gradle/caches/8.14.4/transforms/412568ae0ddbdd5b7e148e5096b42db4/transformed/loader-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.emoji2:emoji2:1.3.0] /home/dhaval/.gradle/caches/8.14.4/transforms/c99979308528e30209801f3c8658212c/transformed/emoji2-1.3.0/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /home/dhaval/.gradle/caches/8.14.4/transforms/807b5fd7756ea7dcc7caf78e62437f78/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.7.0] /home/dhaval/.gradle/caches/8.14.4/transforms/2e5254095bdea0126d4b5aaee575b88f/transformed/lifecycle-livedata-core-ktx-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.7.0] /home/dhaval/.gradle/caches/8.14.4/transforms/afcc101ab863384c9c0adc8f21a3a0c9/transformed/lifecycle-livedata-2.7.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.7.0] /home/dhaval/.gradle/caches/8.14.4/transforms/4ebdaad0ece5ef97e5f763914e0f4a65/transformed/lifecycle-livedata-core-2.7.0/AndroidManifest.xml:17:1-22:12
+MERGED from [io.coil-kt:coil:2.5.0] /home/dhaval/.gradle/caches/8.14.4/transforms/9db65fd03f481ee9f6944f0316a85750/transformed/coil-2.5.0/AndroidManifest.xml:2:1-7:12
+MERGED from [io.coil-kt:coil-base:2.5.0] /home/dhaval/.gradle/caches/8.14.4/transforms/e90ecad785b71fbf606e7c2a58f5a19f/transformed/coil-base-2.5.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.7.0] /home/dhaval/.gradle/caches/8.14.4/transforms/4cdce179fcc757fd828188a32c8311b2/transformed/lifecycle-runtime-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.7.0] /home/dhaval/.gradle/caches/8.14.4/transforms/746ed8922ad83a4e358c286a788591f1/transformed/lifecycle-runtime-ktx-2.7.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0] /home/dhaval/.gradle/caches/8.14.4/transforms/d5ab4ee97906a5d486afc7c45fdc5a77/transformed/lifecycle-viewmodel-savedstate-2.7.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /home/dhaval/.gradle/caches/8.14.4/transforms/c7be52c745621b344dfc728dd46038d4/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] /home/dhaval/.gradle/caches/8.14.4/transforms/487c8422f26317f2f400de8f0841a306/transformed/savedstate-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.7.0] /home/dhaval/.gradle/caches/8.14.4/transforms/b2864c96fd1a7480c0f3f1846dbfc569/transformed/lifecycle-viewmodel-2.7.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose:2.7.0] /home/dhaval/.gradle/caches/8.14.4/transforms/72a48b46611e4aba020c3861e4309edc/transformed/lifecycle-runtime-compose-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0] /home/dhaval/.gradle/caches/8.14.4/transforms/18ed88943cceb0596e0a3f4baeca9a5a/transformed/lifecycle-viewmodel-ktx-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose:2.7.0] /home/dhaval/.gradle/caches/8.14.4/transforms/6c41a76240686f652d9d6f7d3a4155c8/transformed/lifecycle-viewmodel-compose-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.accompanist:accompanist-drawablepainter:0.32.0] /home/dhaval/.gradle/caches/8.14.4/transforms/287c4572aaa3aef5a04390253598b7d8/transformed/accompanist-drawablepainter-0.32.0/AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.compose.ui:ui-android:1.6.5] /home/dhaval/.gradle/caches/8.14.4/transforms/48beb82c6e55b4366819803f0c680c43/transformed/ui-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] /home/dhaval/.gradle/caches/8.14.4/transforms/2d75066b243709f88a9e7fa9573edeee/transformed/viewpager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.autofill:autofill:1.0.0] /home/dhaval/.gradle/caches/8.14.4/transforms/06ee36b02f6de257cbbce392d862b547/transformed/autofill-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.customview:customview:1.0.0] /home/dhaval/.gradle/caches/8.14.4/transforms/ac394f14f9cba6c7829b6f7147db3e54/transformed/customview-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] /home/dhaval/.gradle/caches/8.14.4/transforms/e3cf7a4f5614ab72680c62b92e1f649c/transformed/appcompat-resources-1.6.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /home/dhaval/.gradle/caches/8.14.4/transforms/8e1137e2f02e8a628e39d30c689fd072/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /home/dhaval/.gradle/caches/8.14.4/transforms/82e56302ad0437ba63a0b5f8d58bd9e1/transformed/vectordrawable-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.core:core:1.12.0] /home/dhaval/.gradle/caches/8.14.4/transforms/cf0f59dcc42b7e151bfc1d30a2449e58/transformed/core-1.12.0/AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /home/dhaval/.gradle/caches/8.14.4/transforms/e52ec5a57ece2813bdaa638d9b4f6f93/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.core:core-ktx:1.12.0] /home/dhaval/.gradle/caches/8.14.4/transforms/a0efa504adf5c3a932e708373658f0b8/transformed/core-ktx-1.12.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.room:room-runtime:2.6.1] /home/dhaval/.gradle/caches/8.14.4/transforms/add9d39128111b34fdffeea49352c09d/transformed/room-runtime-2.6.1/AndroidManifest.xml:17:1-31:12
+MERGED from [androidx.room:room-ktx:2.6.1] /home/dhaval/.gradle/caches/8.14.4/transforms/0b50a5c13904f972a6303b5052751f9c/transformed/room-ktx-2.6.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.sqlite:sqlite-framework:2.4.0] /home/dhaval/.gradle/caches/8.14.4/transforms/d076378ff83559a7c4189cb0db26ffc4/transformed/sqlite-framework-2.4.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.sqlite:sqlite:2.4.0] /home/dhaval/.gradle/caches/8.14.4/transforms/a993c1ae9359c4b2ee46426563208dff/transformed/sqlite-2.4.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.6.5] /home/dhaval/.gradle/caches/8.14.4/transforms/fc41b0d1aaa6bda45fe5a36669695ca5/transformed/runtime-saveable-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-android:1.6.5] /home/dhaval/.gradle/caches/8.14.4/transforms/e5d6197a317a4818f2befa635f662791/transformed/runtime-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] /home/dhaval/.gradle/caches/8.14.4/transforms/13a9de1c38505e9987d852819b34b820/transformed/annotation-experimental-1.4.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/dhaval/.gradle/caches/8.14.4/transforms/7ae5304a4cb66bff798909e87c079d74/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:17:1-27:12
+MERGED from [io.noties.markwon:ext-strikethrough:4.6.2] /home/dhaval/.gradle/caches/8.14.4/transforms/5269eae99f66d1f37a767ba91d1f500f/transformed/ext-strikethrough-4.6.2/AndroidManifest.xml:2:1-11:12
+MERGED from [io.noties.markwon:ext-tables:4.6.2] /home/dhaval/.gradle/caches/8.14.4/transforms/7c07cb49dcc00d2260f9ff983a324c7c/transformed/ext-tables-4.6.2/AndroidManifest.xml:2:1-11:12
+MERGED from [io.noties.markwon:core:4.6.2] /home/dhaval/.gradle/caches/8.14.4/transforms/114dd6578385f1e15ea6ccd395469d90/transformed/core-4.6.2/AndroidManifest.xml:2:1-11:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /home/dhaval/.gradle/caches/8.14.4/transforms/f5eb47fb97ed3602d859283161dd4ce7/transformed/core-runtime-2.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] /home/dhaval/.gradle/caches/8.14.4/transforms/b87c358f51ceb948f3bb5e864a3618a5/transformed/interpolator-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/dhaval/.gradle/caches/8.14.4/transforms/da9ab6fa60b3533031b03552eb3fe872/transformed/profileinstaller-1.3.1/AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/dhaval/.gradle/caches/8.14.4/transforms/be459ded268ff06988cd84356d362231/transformed/startup-runtime-1.1.1/AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.0.0] /home/dhaval/.gradle/caches/8.14.4/transforms/a51bfaff828f3372cfca3e590c6e4a69/transformed/tracing-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.exifinterface:exifinterface:1.3.6] /home/dhaval/.gradle/caches/8.14.4/transforms/7446eaaf12643695d08393d0c591e611/transformed/exifinterface-1.3.6/AndroidManifest.xml:17:1-24:12
+MERGED from [com.google.dagger:dagger-lint-aar:2.54] /home/dhaval/.gradle/caches/8.14.4/transforms/85cab3f23c2f0c61c4284365d131d84b/transformed/dagger-lint-aar-2.54/AndroidManifest.xml:16:1-19:12
+	package
+		INJECTED from /home/dhaval/Workspace/kiro/app/src/main/AndroidManifest.xml
+	android:versionName
+		INJECTED from /home/dhaval/Workspace/kiro/app/src/main/AndroidManifest.xml
+	android:versionCode
+		INJECTED from /home/dhaval/Workspace/kiro/app/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /home/dhaval/Workspace/kiro/app/src/main/AndroidManifest.xml:2:11-69
+uses-permission#android.permission.INTERNET
+ADDED from /home/dhaval/Workspace/kiro/app/src/main/AndroidManifest.xml:5:5-67
+	android:name
+		ADDED from /home/dhaval/Workspace/kiro/app/src/main/AndroidManifest.xml:5:22-64
+uses-permission#android.permission.RECORD_AUDIO
+ADDED from /home/dhaval/Workspace/kiro/app/src/main/AndroidManifest.xml:6:5-71
+	android:name
+		ADDED from /home/dhaval/Workspace/kiro/app/src/main/AndroidManifest.xml:6:22-68
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from /home/dhaval/Workspace/kiro/app/src/main/AndroidManifest.xml:7:5-79
+	android:name
+		ADDED from /home/dhaval/Workspace/kiro/app/src/main/AndroidManifest.xml:7:22-76
+uses-permission#android.permission.ACCESS_FINE_LOCATION
+ADDED from /home/dhaval/Workspace/kiro/app/src/main/AndroidManifest.xml:10:5-79
+	android:name
+		ADDED from /home/dhaval/Workspace/kiro/app/src/main/AndroidManifest.xml:10:22-76
+uses-permission#android.permission.ACCESS_COARSE_LOCATION
+ADDED from /home/dhaval/Workspace/kiro/app/src/main/AndroidManifest.xml:11:5-81
+	android:name
+		ADDED from /home/dhaval/Workspace/kiro/app/src/main/AndroidManifest.xml:11:22-78
+application
+ADDED from /home/dhaval/Workspace/kiro/app/src/main/AndroidManifest.xml:13:5-31:19
+INJECTED from /home/dhaval/Workspace/kiro/app/src/main/AndroidManifest.xml:13:5-31:19
+MERGED from [com.google.android.gms:play-services-location:21.1.0] /home/dhaval/.gradle/caches/8.14.4/transforms/8bd78ec356f4f09eb1e597cd662f0963/transformed/play-services-location-21.1.0/AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.gms:play-services-location:21.1.0] /home/dhaval/.gradle/caches/8.14.4/transforms/8bd78ec356f4f09eb1e597cd662f0963/transformed/play-services-location-21.1.0/AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.gms:play-services-base:18.1.0] /home/dhaval/.gradle/caches/8.14.4/transforms/6f7d8137377de4762c7cb1dc88d1cb7c/transformed/play-services-base-18.1.0/AndroidManifest.xml:19:5-23:19
+MERGED from [com.google.android.gms:play-services-base:18.1.0] /home/dhaval/.gradle/caches/8.14.4/transforms/6f7d8137377de4762c7cb1dc88d1cb7c/transformed/play-services-base-18.1.0/AndroidManifest.xml:19:5-23:19
+MERGED from [com.google.android.gms:play-services-tasks:18.0.2] /home/dhaval/.gradle/caches/8.14.4/transforms/221ec04ec698bdaad30ff886f9adfa84/transformed/play-services-tasks-18.0.2/AndroidManifest.xml:5:5-20
+MERGED from [com.google.android.gms:play-services-tasks:18.0.2] /home/dhaval/.gradle/caches/8.14.4/transforms/221ec04ec698bdaad30ff886f9adfa84/transformed/play-services-tasks-18.0.2/AndroidManifest.xml:5:5-20
+MERGED from [com.google.android.gms:play-services-basement:18.1.0] /home/dhaval/.gradle/caches/8.14.4/transforms/05d44d5f11c21ac6cec26c2ecba01474/transformed/play-services-basement-18.1.0/AndroidManifest.xml:20:5-24:19
+MERGED from [com.google.android.gms:play-services-basement:18.1.0] /home/dhaval/.gradle/caches/8.14.4/transforms/05d44d5f11c21ac6cec26c2ecba01474/transformed/play-services-basement-18.1.0/AndroidManifest.xml:20:5-24:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.6.5] /home/dhaval/.gradle/caches/8.14.4/transforms/ca7c58687de686fef6c418f576c4e135/transformed/ui-tooling-release/AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.6.5] /home/dhaval/.gradle/caches/8.14.4/transforms/ca7c58687de686fef6c418f576c4e135/transformed/ui-tooling-release/AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] /home/dhaval/.gradle/caches/8.14.4/transforms/c99979308528e30209801f3c8658212c/transformed/emoji2-1.3.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] /home/dhaval/.gradle/caches/8.14.4/transforms/c99979308528e30209801f3c8658212c/transformed/emoji2-1.3.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /home/dhaval/.gradle/caches/8.14.4/transforms/807b5fd7756ea7dcc7caf78e62437f78/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /home/dhaval/.gradle/caches/8.14.4/transforms/807b5fd7756ea7dcc7caf78e62437f78/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.12.0] /home/dhaval/.gradle/caches/8.14.4/transforms/cf0f59dcc42b7e151bfc1d30a2449e58/transformed/core-1.12.0/AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.12.0] /home/dhaval/.gradle/caches/8.14.4/transforms/cf0f59dcc42b7e151bfc1d30a2449e58/transformed/core-1.12.0/AndroidManifest.xml:28:5-89
+MERGED from [androidx.room:room-runtime:2.6.1] /home/dhaval/.gradle/caches/8.14.4/transforms/add9d39128111b34fdffeea49352c09d/transformed/room-runtime-2.6.1/AndroidManifest.xml:23:5-29:19
+MERGED from [androidx.room:room-runtime:2.6.1] /home/dhaval/.gradle/caches/8.14.4/transforms/add9d39128111b34fdffeea49352c09d/transformed/room-runtime-2.6.1/AndroidManifest.xml:23:5-29:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/dhaval/.gradle/caches/8.14.4/transforms/7ae5304a4cb66bff798909e87c079d74/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/dhaval/.gradle/caches/8.14.4/transforms/7ae5304a4cb66bff798909e87c079d74/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/dhaval/.gradle/caches/8.14.4/transforms/da9ab6fa60b3533031b03552eb3fe872/transformed/profileinstaller-1.3.1/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/dhaval/.gradle/caches/8.14.4/transforms/da9ab6fa60b3533031b03552eb3fe872/transformed/profileinstaller-1.3.1/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/dhaval/.gradle/caches/8.14.4/transforms/be459ded268ff06988cd84356d362231/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/dhaval/.gradle/caches/8.14.4/transforms/be459ded268ff06988cd84356d362231/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+	android:extractNativeLibs
+		INJECTED from /home/dhaval/Workspace/kiro/app/src/main/AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.12.0] /home/dhaval/.gradle/caches/8.14.4/transforms/cf0f59dcc42b7e151bfc1d30a2449e58/transformed/core-1.12.0/AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from /home/dhaval/Workspace/kiro/app/src/main/AndroidManifest.xml:19:9-35
+	android:label
+		ADDED from /home/dhaval/Workspace/kiro/app/src/main/AndroidManifest.xml:17:9-41
+	android:roundIcon
+		ADDED from /home/dhaval/Workspace/kiro/app/src/main/AndroidManifest.xml:18:9-54
+	android:icon
+		ADDED from /home/dhaval/Workspace/kiro/app/src/main/AndroidManifest.xml:16:9-43
+	android:allowBackup
+		ADDED from /home/dhaval/Workspace/kiro/app/src/main/AndroidManifest.xml:15:9-35
+	android:theme
+		ADDED from /home/dhaval/Workspace/kiro/app/src/main/AndroidManifest.xml:20:9-53
+	android:name
+		ADDED from /home/dhaval/Workspace/kiro/app/src/main/AndroidManifest.xml:14:9-51
+activity#com.prakriti.sahayak.MainActivity
+ADDED from /home/dhaval/Workspace/kiro/app/src/main/AndroidManifest.xml:22:9-30:20
+	android:exported
+		ADDED from /home/dhaval/Workspace/kiro/app/src/main/AndroidManifest.xml:24:13-36
+	android:theme
+		ADDED from /home/dhaval/Workspace/kiro/app/src/main/AndroidManifest.xml:25:13-57
+	android:name
+		ADDED from /home/dhaval/Workspace/kiro/app/src/main/AndroidManifest.xml:23:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from /home/dhaval/Workspace/kiro/app/src/main/AndroidManifest.xml:26:13-29:29
+action#android.intent.action.MAIN
+ADDED from /home/dhaval/Workspace/kiro/app/src/main/AndroidManifest.xml:27:17-69
+	android:name
+		ADDED from /home/dhaval/Workspace/kiro/app/src/main/AndroidManifest.xml:27:25-66
+category#android.intent.category.LAUNCHER
+ADDED from /home/dhaval/Workspace/kiro/app/src/main/AndroidManifest.xml:28:17-77
+	android:name
+		ADDED from /home/dhaval/Workspace/kiro/app/src/main/AndroidManifest.xml:28:27-74
+uses-sdk
+INJECTED from /home/dhaval/Workspace/kiro/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /home/dhaval/Workspace/kiro/app/src/main/AndroidManifest.xml
+INJECTED from /home/dhaval/Workspace/kiro/app/src/main/AndroidManifest.xml
+MERGED from [com.google.android.gms:play-services-location:21.1.0] /home/dhaval/.gradle/caches/8.14.4/transforms/8bd78ec356f4f09eb1e597cd662f0963/transformed/play-services-location-21.1.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-location:21.1.0] /home/dhaval/.gradle/caches/8.14.4/transforms/8bd78ec356f4f09eb1e597cd662f0963/transformed/play-services-location-21.1.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-base:18.1.0] /home/dhaval/.gradle/caches/8.14.4/transforms/6f7d8137377de4762c7cb1dc88d1cb7c/transformed/play-services-base-18.1.0/AndroidManifest.xml:18:5-43
+MERGED from [com.google.android.gms:play-services-base:18.1.0] /home/dhaval/.gradle/caches/8.14.4/transforms/6f7d8137377de4762c7cb1dc88d1cb7c/transformed/play-services-base-18.1.0/AndroidManifest.xml:18:5-43
+MERGED from [com.google.android.gms:play-services-tasks:18.0.2] /home/dhaval/.gradle/caches/8.14.4/transforms/221ec04ec698bdaad30ff886f9adfa84/transformed/play-services-tasks-18.0.2/AndroidManifest.xml:4:5-43
+MERGED from [com.google.android.gms:play-services-tasks:18.0.2] /home/dhaval/.gradle/caches/8.14.4/transforms/221ec04ec698bdaad30ff886f9adfa84/transformed/play-services-tasks-18.0.2/AndroidManifest.xml:4:5-43
+MERGED from [com.google.android.gms:play-services-basement:18.1.0] /home/dhaval/.gradle/caches/8.14.4/transforms/05d44d5f11c21ac6cec26c2ecba01474/transformed/play-services-basement-18.1.0/AndroidManifest.xml:18:5-43
+MERGED from [com.google.android.gms:play-services-basement:18.1.0] /home/dhaval/.gradle/caches/8.14.4/transforms/05d44d5f11c21ac6cec26c2ecba01474/transformed/play-services-basement-18.1.0/AndroidManifest.xml:18:5-43
+MERGED from [androidx.hilt:hilt-navigation-compose:1.2.0] /home/dhaval/.gradle/caches/8.14.4/transforms/4b9cdb7bc41af74c639bc427fa262deb/transformed/hilt-navigation-compose-1.2.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.hilt:hilt-navigation-compose:1.2.0] /home/dhaval/.gradle/caches/8.14.4/transforms/4b9cdb7bc41af74c639bc427fa262deb/transformed/hilt-navigation-compose-1.2.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.hilt:hilt-navigation:1.2.0] /home/dhaval/.gradle/caches/8.14.4/transforms/69c88807e355912335c4a8561ef38142/transformed/hilt-navigation-1.2.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.hilt:hilt-navigation:1.2.0] /home/dhaval/.gradle/caches/8.14.4/transforms/69c88807e355912335c4a8561ef38142/transformed/hilt-navigation-1.2.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-common:2.7.7] /home/dhaval/.gradle/caches/8.14.4/transforms/c8069ed1f0b35fe9ad4dc34a55224927/transformed/navigation-common-2.7.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common:2.7.7] /home/dhaval/.gradle/caches/8.14.4/transforms/c8069ed1f0b35fe9ad4dc34a55224927/transformed/navigation-common-2.7.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime:2.7.7] /home/dhaval/.gradle/caches/8.14.4/transforms/0f9b5cef06a2cc19f48e516fb2f84e7f/transformed/navigation-runtime-2.7.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime:2.7.7] /home/dhaval/.gradle/caches/8.14.4/transforms/0f9b5cef06a2cc19f48e516fb2f84e7f/transformed/navigation-runtime-2.7.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common-ktx:2.7.7] /home/dhaval/.gradle/caches/8.14.4/transforms/d327189e6ccaaa0f9675bb9b48cb240c/transformed/navigation-common-ktx-2.7.7/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-common-ktx:2.7.7] /home/dhaval/.gradle/caches/8.14.4/transforms/d327189e6ccaaa0f9675bb9b48cb240c/transformed/navigation-common-ktx-2.7.7/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.7.7] /home/dhaval/.gradle/caches/8.14.4/transforms/9d846b7537aaab839de61df0901f30cf/transformed/navigation-runtime-ktx-2.7.7/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.7.7] /home/dhaval/.gradle/caches/8.14.4/transforms/9d846b7537aaab839de61df0901f30cf/transformed/navigation-runtime-ktx-2.7.7/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-compose:2.7.7] /home/dhaval/.gradle/caches/8.14.4/transforms/04197480407acd9c489579afff60bf59/transformed/navigation-compose-2.7.7/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-compose:2.7.7] /home/dhaval/.gradle/caches/8.14.4/transforms/04197480407acd9c489579afff60bf59/transformed/navigation-compose-2.7.7/AndroidManifest.xml:5:5-44
+MERGED from [com.google.dagger:hilt-android:2.54] /home/dhaval/.gradle/caches/8.14.4/transforms/e82520dca7f38b3f0340dd7325b65592/transformed/hilt-android-2.54/AndroidManifest.xml:18:3-42
+MERGED from [com.google.dagger:hilt-android:2.54] /home/dhaval/.gradle/caches/8.14.4/transforms/e82520dca7f38b3f0340dd7325b65592/transformed/hilt-android-2.54/AndroidManifest.xml:18:3-42
+MERGED from [androidx.fragment:fragment:1.5.1] /home/dhaval/.gradle/caches/8.14.4/transforms/f4b48ca393f1248b4dbff9ed402123a0/transformed/fragment-1.5.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.5.1] /home/dhaval/.gradle/caches/8.14.4/transforms/f4b48ca393f1248b4dbff9ed402123a0/transformed/fragment-1.5.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.activity:activity:1.8.2] /home/dhaval/.gradle/caches/8.14.4/transforms/8809387dc3c64b617d6858b06a5be5b0/transformed/activity-1.8.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.8.2] /home/dhaval/.gradle/caches/8.14.4/transforms/8809387dc3c64b617d6858b06a5be5b0/transformed/activity-1.8.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity-ktx:1.8.2] /home/dhaval/.gradle/caches/8.14.4/transforms/f669a3dcb1b0c3a9e4e5c5bf39657902/transformed/activity-ktx-1.8.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.8.2] /home/dhaval/.gradle/caches/8.14.4/transforms/f669a3dcb1b0c3a9e4e5c5bf39657902/transformed/activity-ktx-1.8.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material3:material3-android:1.2.1] /home/dhaval/.gradle/caches/8.14.4/transforms/a2c15f941fc1f419170610b9256274dd/transformed/material3-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material3:material3-android:1.2.1] /home/dhaval/.gradle/caches/8.14.4/transforms/a2c15f941fc1f419170610b9256274dd/transformed/material3-release/AndroidManifest.xml:20:5-44
+MERGED from [io.coil-kt:coil-compose:2.5.0] /home/dhaval/.gradle/caches/8.14.4/transforms/190dbbe2114cf20b2237a66ff1a62dcc/transformed/coil-compose-2.5.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-compose:2.5.0] /home/dhaval/.gradle/caches/8.14.4/transforms/190dbbe2114cf20b2237a66ff1a62dcc/transformed/coil-compose-2.5.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-compose-base:2.5.0] /home/dhaval/.gradle/caches/8.14.4/transforms/33872ee8ad15bc1994471f815bbddf3e/transformed/coil-compose-base-2.5.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-compose-base:2.5.0] /home/dhaval/.gradle/caches/8.14.4/transforms/33872ee8ad15bc1994471f815bbddf3e/transformed/coil-compose-base-2.5.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-android:1.6.5] /home/dhaval/.gradle/caches/8.14.4/transforms/40bc7022ace12cf9bc1ab324c0a866e3/transformed/material-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-android:1.6.5] /home/dhaval/.gradle/caches/8.14.4/transforms/40bc7022ace12cf9bc1ab324c0a866e3/transformed/material-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.6.5] /home/dhaval/.gradle/caches/8.14.4/transforms/4d003efd76779566e1c9d1d8bf2a2e22/transformed/material-icons-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.6.5] /home/dhaval/.gradle/caches/8.14.4/transforms/4d003efd76779566e1c9d1d8bf2a2e22/transformed/material-icons-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-extended-android:1.6.5] /home/dhaval/.gradle/caches/8.14.4/transforms/bd53e4fc7a2f5c18e3f49fd3501fc4dd/transformed/material-icons-extended-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-extended-android:1.6.5] /home/dhaval/.gradle/caches/8.14.4/transforms/bd53e4fc7a2f5c18e3f49fd3501fc4dd/transformed/material-icons-extended-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.6.5] /home/dhaval/.gradle/caches/8.14.4/transforms/b467e8084bca9e39136405758d226996/transformed/material-ripple-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.6.5] /home/dhaval/.gradle/caches/8.14.4/transforms/b467e8084bca9e39136405758d226996/transformed/material-ripple-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.6.5] /home/dhaval/.gradle/caches/8.14.4/transforms/61508f3ef19f0689095d25f28add66e6/transformed/animation-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.6.5] /home/dhaval/.gradle/caches/8.14.4/transforms/61508f3ef19f0689095d25f28add66e6/transformed/animation-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.6.5] /home/dhaval/.gradle/caches/8.14.4/transforms/ea99faf6e990224a072065fc3189baf9/transformed/animation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.6.5] /home/dhaval/.gradle/caches/8.14.4/transforms/ea99faf6e990224a072065fc3189baf9/transformed/animation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.6.5] /home/dhaval/.gradle/caches/8.14.4/transforms/12978a7f8478f75d60b014e3c6e207d3/transformed/foundation-layout-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.6.5] /home/dhaval/.gradle/caches/8.14.4/transforms/12978a7f8478f75d60b014e3c6e207d3/transformed/foundation-layout-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.6.5] /home/dhaval/.gradle/caches/8.14.4/transforms/5cf48cb4a5bbd64be91dcc852f71c83d/transformed/foundation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.6.5] /home/dhaval/.gradle/caches/8.14.4/transforms/5cf48cb4a5bbd64be91dcc852f71c83d/transformed/foundation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.6.5] /home/dhaval/.gradle/caches/8.14.4/transforms/97ae809a0c5f246608169059cdc83325/transformed/ui-tooling-data-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.6.5] /home/dhaval/.gradle/caches/8.14.4/transforms/97ae809a0c5f246608169059cdc83325/transformed/ui-tooling-data-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.6.5] /home/dhaval/.gradle/caches/8.14.4/transforms/514d539de33001783d9f58774e5453ba/transformed/ui-unit-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.6.5] /home/dhaval/.gradle/caches/8.14.4/transforms/514d539de33001783d9f58774e5453ba/transformed/ui-unit-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.6.5] /home/dhaval/.gradle/caches/8.14.4/transforms/b518b4436178059dd6f8f407d90edcb9/transformed/ui-geometry-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.6.5] /home/dhaval/.gradle/caches/8.14.4/transforms/b518b4436178059dd6f8f407d90edcb9/transformed/ui-geometry-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.6.5] /home/dhaval/.gradle/caches/8.14.4/transforms/37f3ec8727b85b50558663a38780f926/transformed/ui-util-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.6.5] /home/dhaval/.gradle/caches/8.14.4/transforms/37f3ec8727b85b50558663a38780f926/transformed/ui-util-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.6.5] /home/dhaval/.gradle/caches/8.14.4/transforms/204cdbdc55b0c5763e65774617cf94c1/transformed/ui-text-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.6.5] /home/dhaval/.gradle/caches/8.14.4/transforms/204cdbdc55b0c5763e65774617cf94c1/transformed/ui-text-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.6.5] /home/dhaval/.gradle/caches/8.14.4/transforms/1c97145b810bd3114d41cffb46e5bbf6/transformed/ui-tooling-preview-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.6.5] /home/dhaval/.gradle/caches/8.14.4/transforms/1c97145b810bd3114d41cffb46e5bbf6/transformed/ui-tooling-preview-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.6.5] /home/dhaval/.gradle/caches/8.14.4/transforms/69b5c6018b326e4416cc48c0459a11d4/transformed/ui-graphics-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.6.5] /home/dhaval/.gradle/caches/8.14.4/transforms/69b5c6018b326e4416cc48c0459a11d4/transformed/ui-graphics-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.6.5] /home/dhaval/.gradle/caches/8.14.4/transforms/ca7c58687de686fef6c418f576c4e135/transformed/ui-tooling-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.6.5] /home/dhaval/.gradle/caches/8.14.4/transforms/ca7c58687de686fef6c418f576c4e135/transformed/ui-tooling-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity-compose:1.8.2] /home/dhaval/.gradle/caches/8.14.4/transforms/bde2ccc0d561df23261906b48bbcd0fc/transformed/activity-compose-1.8.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.8.2] /home/dhaval/.gradle/caches/8.14.4/transforms/bde2ccc0d561df23261906b48bbcd0fc/transformed/activity-compose-1.8.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.loader:loader:1.0.0] /home/dhaval/.gradle/caches/8.14.4/transforms/412568ae0ddbdd5b7e148e5096b42db4/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /home/dhaval/.gradle/caches/8.14.4/transforms/412568ae0ddbdd5b7e148e5096b42db4/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] /home/dhaval/.gradle/caches/8.14.4/transforms/c99979308528e30209801f3c8658212c/transformed/emoji2-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] /home/dhaval/.gradle/caches/8.14.4/transforms/c99979308528e30209801f3c8658212c/transformed/emoji2-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /home/dhaval/.gradle/caches/8.14.4/transforms/807b5fd7756ea7dcc7caf78e62437f78/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /home/dhaval/.gradle/caches/8.14.4/transforms/807b5fd7756ea7dcc7caf78e62437f78/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.7.0] /home/dhaval/.gradle/caches/8.14.4/transforms/2e5254095bdea0126d4b5aaee575b88f/transformed/lifecycle-livedata-core-ktx-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.7.0] /home/dhaval/.gradle/caches/8.14.4/transforms/2e5254095bdea0126d4b5aaee575b88f/transformed/lifecycle-livedata-core-ktx-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.7.0] /home/dhaval/.gradle/caches/8.14.4/transforms/afcc101ab863384c9c0adc8f21a3a0c9/transformed/lifecycle-livedata-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.7.0] /home/dhaval/.gradle/caches/8.14.4/transforms/afcc101ab863384c9c0adc8f21a3a0c9/transformed/lifecycle-livedata-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.7.0] /home/dhaval/.gradle/caches/8.14.4/transforms/4ebdaad0ece5ef97e5f763914e0f4a65/transformed/lifecycle-livedata-core-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.7.0] /home/dhaval/.gradle/caches/8.14.4/transforms/4ebdaad0ece5ef97e5f763914e0f4a65/transformed/lifecycle-livedata-core-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [io.coil-kt:coil:2.5.0] /home/dhaval/.gradle/caches/8.14.4/transforms/9db65fd03f481ee9f6944f0316a85750/transformed/coil-2.5.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil:2.5.0] /home/dhaval/.gradle/caches/8.14.4/transforms/9db65fd03f481ee9f6944f0316a85750/transformed/coil-2.5.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-base:2.5.0] /home/dhaval/.gradle/caches/8.14.4/transforms/e90ecad785b71fbf606e7c2a58f5a19f/transformed/coil-base-2.5.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-base:2.5.0] /home/dhaval/.gradle/caches/8.14.4/transforms/e90ecad785b71fbf606e7c2a58f5a19f/transformed/coil-base-2.5.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.7.0] /home/dhaval/.gradle/caches/8.14.4/transforms/4cdce179fcc757fd828188a32c8311b2/transformed/lifecycle-runtime-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.7.0] /home/dhaval/.gradle/caches/8.14.4/transforms/4cdce179fcc757fd828188a32c8311b2/transformed/lifecycle-runtime-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.7.0] /home/dhaval/.gradle/caches/8.14.4/transforms/746ed8922ad83a4e358c286a788591f1/transformed/lifecycle-runtime-ktx-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.7.0] /home/dhaval/.gradle/caches/8.14.4/transforms/746ed8922ad83a4e358c286a788591f1/transformed/lifecycle-runtime-ktx-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0] /home/dhaval/.gradle/caches/8.14.4/transforms/d5ab4ee97906a5d486afc7c45fdc5a77/transformed/lifecycle-viewmodel-savedstate-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0] /home/dhaval/.gradle/caches/8.14.4/transforms/d5ab4ee97906a5d486afc7c45fdc5a77/transformed/lifecycle-viewmodel-savedstate-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /home/dhaval/.gradle/caches/8.14.4/transforms/c7be52c745621b344dfc728dd46038d4/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /home/dhaval/.gradle/caches/8.14.4/transforms/c7be52c745621b344dfc728dd46038d4/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /home/dhaval/.gradle/caches/8.14.4/transforms/487c8422f26317f2f400de8f0841a306/transformed/savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /home/dhaval/.gradle/caches/8.14.4/transforms/487c8422f26317f2f400de8f0841a306/transformed/savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.7.0] /home/dhaval/.gradle/caches/8.14.4/transforms/b2864c96fd1a7480c0f3f1846dbfc569/transformed/lifecycle-viewmodel-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.7.0] /home/dhaval/.gradle/caches/8.14.4/transforms/b2864c96fd1a7480c0f3f1846dbfc569/transformed/lifecycle-viewmodel-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose:2.7.0] /home/dhaval/.gradle/caches/8.14.4/transforms/72a48b46611e4aba020c3861e4309edc/transformed/lifecycle-runtime-compose-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose:2.7.0] /home/dhaval/.gradle/caches/8.14.4/transforms/72a48b46611e4aba020c3861e4309edc/transformed/lifecycle-runtime-compose-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0] /home/dhaval/.gradle/caches/8.14.4/transforms/18ed88943cceb0596e0a3f4baeca9a5a/transformed/lifecycle-viewmodel-ktx-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0] /home/dhaval/.gradle/caches/8.14.4/transforms/18ed88943cceb0596e0a3f4baeca9a5a/transformed/lifecycle-viewmodel-ktx-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose:2.7.0] /home/dhaval/.gradle/caches/8.14.4/transforms/6c41a76240686f652d9d6f7d3a4155c8/transformed/lifecycle-viewmodel-compose-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose:2.7.0] /home/dhaval/.gradle/caches/8.14.4/transforms/6c41a76240686f652d9d6f7d3a4155c8/transformed/lifecycle-viewmodel-compose-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.accompanist:accompanist-drawablepainter:0.32.0] /home/dhaval/.gradle/caches/8.14.4/transforms/287c4572aaa3aef5a04390253598b7d8/transformed/accompanist-drawablepainter-0.32.0/AndroidManifest.xml:21:5-44
+MERGED from [com.google.accompanist:accompanist-drawablepainter:0.32.0] /home/dhaval/.gradle/caches/8.14.4/transforms/287c4572aaa3aef5a04390253598b7d8/transformed/accompanist-drawablepainter-0.32.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.compose.ui:ui-android:1.6.5] /home/dhaval/.gradle/caches/8.14.4/transforms/48beb82c6e55b4366819803f0c680c43/transformed/ui-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.6.5] /home/dhaval/.gradle/caches/8.14.4/transforms/48beb82c6e55b4366819803f0c680c43/transformed/ui-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /home/dhaval/.gradle/caches/8.14.4/transforms/2d75066b243709f88a9e7fa9573edeee/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /home/dhaval/.gradle/caches/8.14.4/transforms/2d75066b243709f88a9e7fa9573edeee/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.autofill:autofill:1.0.0] /home/dhaval/.gradle/caches/8.14.4/transforms/06ee36b02f6de257cbbce392d862b547/transformed/autofill-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.autofill:autofill:1.0.0] /home/dhaval/.gradle/caches/8.14.4/transforms/06ee36b02f6de257cbbce392d862b547/transformed/autofill-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.0.0] /home/dhaval/.gradle/caches/8.14.4/transforms/ac394f14f9cba6c7829b6f7147db3e54/transformed/customview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.0.0] /home/dhaval/.gradle/caches/8.14.4/transforms/ac394f14f9cba6c7829b6f7147db3e54/transformed/customview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] /home/dhaval/.gradle/caches/8.14.4/transforms/e3cf7a4f5614ab72680c62b92e1f649c/transformed/appcompat-resources-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] /home/dhaval/.gradle/caches/8.14.4/transforms/e3cf7a4f5614ab72680c62b92e1f649c/transformed/appcompat-resources-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /home/dhaval/.gradle/caches/8.14.4/transforms/8e1137e2f02e8a628e39d30c689fd072/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /home/dhaval/.gradle/caches/8.14.4/transforms/8e1137e2f02e8a628e39d30c689fd072/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /home/dhaval/.gradle/caches/8.14.4/transforms/82e56302ad0437ba63a0b5f8d58bd9e1/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /home/dhaval/.gradle/caches/8.14.4/transforms/82e56302ad0437ba63a0b5f8d58bd9e1/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core:1.12.0] /home/dhaval/.gradle/caches/8.14.4/transforms/cf0f59dcc42b7e151bfc1d30a2449e58/transformed/core-1.12.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.12.0] /home/dhaval/.gradle/caches/8.14.4/transforms/cf0f59dcc42b7e151bfc1d30a2449e58/transformed/core-1.12.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /home/dhaval/.gradle/caches/8.14.4/transforms/e52ec5a57ece2813bdaa638d9b4f6f93/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /home/dhaval/.gradle/caches/8.14.4/transforms/e52ec5a57ece2813bdaa638d9b4f6f93/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.core:core-ktx:1.12.0] /home/dhaval/.gradle/caches/8.14.4/transforms/a0efa504adf5c3a932e708373658f0b8/transformed/core-ktx-1.12.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.12.0] /home/dhaval/.gradle/caches/8.14.4/transforms/a0efa504adf5c3a932e708373658f0b8/transformed/core-ktx-1.12.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.room:room-runtime:2.6.1] /home/dhaval/.gradle/caches/8.14.4/transforms/add9d39128111b34fdffeea49352c09d/transformed/room-runtime-2.6.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.room:room-runtime:2.6.1] /home/dhaval/.gradle/caches/8.14.4/transforms/add9d39128111b34fdffeea49352c09d/transformed/room-runtime-2.6.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.room:room-ktx:2.6.1] /home/dhaval/.gradle/caches/8.14.4/transforms/0b50a5c13904f972a6303b5052751f9c/transformed/room-ktx-2.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.room:room-ktx:2.6.1] /home/dhaval/.gradle/caches/8.14.4/transforms/0b50a5c13904f972a6303b5052751f9c/transformed/room-ktx-2.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-framework:2.4.0] /home/dhaval/.gradle/caches/8.14.4/transforms/d076378ff83559a7c4189cb0db26ffc4/transformed/sqlite-framework-2.4.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-framework:2.4.0] /home/dhaval/.gradle/caches/8.14.4/transforms/d076378ff83559a7c4189cb0db26ffc4/transformed/sqlite-framework-2.4.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite:2.4.0] /home/dhaval/.gradle/caches/8.14.4/transforms/a993c1ae9359c4b2ee46426563208dff/transformed/sqlite-2.4.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite:2.4.0] /home/dhaval/.gradle/caches/8.14.4/transforms/a993c1ae9359c4b2ee46426563208dff/transformed/sqlite-2.4.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.6.5] /home/dhaval/.gradle/caches/8.14.4/transforms/fc41b0d1aaa6bda45fe5a36669695ca5/transformed/runtime-saveable-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.6.5] /home/dhaval/.gradle/caches/8.14.4/transforms/fc41b0d1aaa6bda45fe5a36669695ca5/transformed/runtime-saveable-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.6.5] /home/dhaval/.gradle/caches/8.14.4/transforms/e5d6197a317a4818f2befa635f662791/transformed/runtime-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.6.5] /home/dhaval/.gradle/caches/8.14.4/transforms/e5d6197a317a4818f2befa635f662791/transformed/runtime-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] /home/dhaval/.gradle/caches/8.14.4/transforms/13a9de1c38505e9987d852819b34b820/transformed/annotation-experimental-1.4.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] /home/dhaval/.gradle/caches/8.14.4/transforms/13a9de1c38505e9987d852819b34b820/transformed/annotation-experimental-1.4.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/dhaval/.gradle/caches/8.14.4/transforms/7ae5304a4cb66bff798909e87c079d74/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/dhaval/.gradle/caches/8.14.4/transforms/7ae5304a4cb66bff798909e87c079d74/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [io.noties.markwon:ext-strikethrough:4.6.2] /home/dhaval/.gradle/caches/8.14.4/transforms/5269eae99f66d1f37a767ba91d1f500f/transformed/ext-strikethrough-4.6.2/AndroidManifest.xml:7:5-9:41
+MERGED from [io.noties.markwon:ext-strikethrough:4.6.2] /home/dhaval/.gradle/caches/8.14.4/transforms/5269eae99f66d1f37a767ba91d1f500f/transformed/ext-strikethrough-4.6.2/AndroidManifest.xml:7:5-9:41
+MERGED from [io.noties.markwon:ext-tables:4.6.2] /home/dhaval/.gradle/caches/8.14.4/transforms/7c07cb49dcc00d2260f9ff983a324c7c/transformed/ext-tables-4.6.2/AndroidManifest.xml:7:5-9:41
+MERGED from [io.noties.markwon:ext-tables:4.6.2] /home/dhaval/.gradle/caches/8.14.4/transforms/7c07cb49dcc00d2260f9ff983a324c7c/transformed/ext-tables-4.6.2/AndroidManifest.xml:7:5-9:41
+MERGED from [io.noties.markwon:core:4.6.2] /home/dhaval/.gradle/caches/8.14.4/transforms/114dd6578385f1e15ea6ccd395469d90/transformed/core-4.6.2/AndroidManifest.xml:7:5-9:41
+MERGED from [io.noties.markwon:core:4.6.2] /home/dhaval/.gradle/caches/8.14.4/transforms/114dd6578385f1e15ea6ccd395469d90/transformed/core-4.6.2/AndroidManifest.xml:7:5-9:41
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /home/dhaval/.gradle/caches/8.14.4/transforms/f5eb47fb97ed3602d859283161dd4ce7/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /home/dhaval/.gradle/caches/8.14.4/transforms/f5eb47fb97ed3602d859283161dd4ce7/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /home/dhaval/.gradle/caches/8.14.4/transforms/b87c358f51ceb948f3bb5e864a3618a5/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /home/dhaval/.gradle/caches/8.14.4/transforms/b87c358f51ceb948f3bb5e864a3618a5/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/dhaval/.gradle/caches/8.14.4/transforms/da9ab6fa60b3533031b03552eb3fe872/transformed/profileinstaller-1.3.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/dhaval/.gradle/caches/8.14.4/transforms/da9ab6fa60b3533031b03552eb3fe872/transformed/profileinstaller-1.3.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/dhaval/.gradle/caches/8.14.4/transforms/be459ded268ff06988cd84356d362231/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/dhaval/.gradle/caches/8.14.4/transforms/be459ded268ff06988cd84356d362231/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.0.0] /home/dhaval/.gradle/caches/8.14.4/transforms/a51bfaff828f3372cfca3e590c6e4a69/transformed/tracing-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] /home/dhaval/.gradle/caches/8.14.4/transforms/a51bfaff828f3372cfca3e590c6e4a69/transformed/tracing-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.exifinterface:exifinterface:1.3.6] /home/dhaval/.gradle/caches/8.14.4/transforms/7446eaaf12643695d08393d0c591e611/transformed/exifinterface-1.3.6/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.exifinterface:exifinterface:1.3.6] /home/dhaval/.gradle/caches/8.14.4/transforms/7446eaaf12643695d08393d0c591e611/transformed/exifinterface-1.3.6/AndroidManifest.xml:20:5-22:41
+MERGED from [com.google.dagger:dagger-lint-aar:2.54] /home/dhaval/.gradle/caches/8.14.4/transforms/85cab3f23c2f0c61c4284365d131d84b/transformed/dagger-lint-aar-2.54/AndroidManifest.xml:18:3-42
+MERGED from [com.google.dagger:dagger-lint-aar:2.54] /home/dhaval/.gradle/caches/8.14.4/transforms/85cab3f23c2f0c61c4284365d131d84b/transformed/dagger-lint-aar-2.54/AndroidManifest.xml:18:3-42
+	android:targetSdkVersion
+		INJECTED from /home/dhaval/Workspace/kiro/app/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /home/dhaval/Workspace/kiro/app/src/main/AndroidManifest.xml
+activity#com.google.android.gms.common.api.GoogleApiActivity
+ADDED from [com.google.android.gms:play-services-base:18.1.0] /home/dhaval/.gradle/caches/8.14.4/transforms/6f7d8137377de4762c7cb1dc88d1cb7c/transformed/play-services-base-18.1.0/AndroidManifest.xml:20:9-22:45
+	android:exported
+		ADDED from [com.google.android.gms:play-services-base:18.1.0] /home/dhaval/.gradle/caches/8.14.4/transforms/6f7d8137377de4762c7cb1dc88d1cb7c/transformed/play-services-base-18.1.0/AndroidManifest.xml:22:19-43
+	android:theme
+		ADDED from [com.google.android.gms:play-services-base:18.1.0] /home/dhaval/.gradle/caches/8.14.4/transforms/6f7d8137377de4762c7cb1dc88d1cb7c/transformed/play-services-base-18.1.0/AndroidManifest.xml:21:19-78
+	android:name
+		ADDED from [com.google.android.gms:play-services-base:18.1.0] /home/dhaval/.gradle/caches/8.14.4/transforms/6f7d8137377de4762c7cb1dc88d1cb7c/transformed/play-services-base-18.1.0/AndroidManifest.xml:20:19-85
+meta-data#com.google.android.gms.version
+ADDED from [com.google.android.gms:play-services-basement:18.1.0] /home/dhaval/.gradle/caches/8.14.4/transforms/05d44d5f11c21ac6cec26c2ecba01474/transformed/play-services-basement-18.1.0/AndroidManifest.xml:21:9-23:69
+	android:value
+		ADDED from [com.google.android.gms:play-services-basement:18.1.0] /home/dhaval/.gradle/caches/8.14.4/transforms/05d44d5f11c21ac6cec26c2ecba01474/transformed/play-services-basement-18.1.0/AndroidManifest.xml:23:13-66
+	android:name
+		ADDED from [com.google.android.gms:play-services-basement:18.1.0] /home/dhaval/.gradle/caches/8.14.4/transforms/05d44d5f11c21ac6cec26c2ecba01474/transformed/play-services-basement-18.1.0/AndroidManifest.xml:22:13-58
+activity#androidx.compose.ui.tooling.PreviewActivity
+ADDED from [androidx.compose.ui:ui-tooling-android:1.6.5] /home/dhaval/.gradle/caches/8.14.4/transforms/ca7c58687de686fef6c418f576c4e135/transformed/ui-tooling-release/AndroidManifest.xml:23:9-25:39
+	android:exported
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.6.5] /home/dhaval/.gradle/caches/8.14.4/transforms/ca7c58687de686fef6c418f576c4e135/transformed/ui-tooling-release/AndroidManifest.xml:25:13-36
+	android:name
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.6.5] /home/dhaval/.gradle/caches/8.14.4/transforms/ca7c58687de686fef6c418f576c4e135/transformed/ui-tooling-release/AndroidManifest.xml:24:13-71
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.3.0] /home/dhaval/.gradle/caches/8.14.4/transforms/c99979308528e30209801f3c8658212c/transformed/emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /home/dhaval/.gradle/caches/8.14.4/transforms/807b5fd7756ea7dcc7caf78e62437f78/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /home/dhaval/.gradle/caches/8.14.4/transforms/807b5fd7756ea7dcc7caf78e62437f78/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/dhaval/.gradle/caches/8.14.4/transforms/da9ab6fa60b3533031b03552eb3fe872/transformed/profileinstaller-1.3.1/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/dhaval/.gradle/caches/8.14.4/transforms/da9ab6fa60b3533031b03552eb3fe872/transformed/profileinstaller-1.3.1/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/dhaval/.gradle/caches/8.14.4/transforms/be459ded268ff06988cd84356d362231/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/dhaval/.gradle/caches/8.14.4/transforms/be459ded268ff06988cd84356d362231/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /home/dhaval/.gradle/caches/8.14.4/transforms/c99979308528e30209801f3c8658212c/transformed/emoji2-1.3.0/AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /home/dhaval/.gradle/caches/8.14.4/transforms/c99979308528e30209801f3c8658212c/transformed/emoji2-1.3.0/AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /home/dhaval/.gradle/caches/8.14.4/transforms/c99979308528e30209801f3c8658212c/transformed/emoji2-1.3.0/AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /home/dhaval/.gradle/caches/8.14.4/transforms/c99979308528e30209801f3c8658212c/transformed/emoji2-1.3.0/AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.3.0] /home/dhaval/.gradle/caches/8.14.4/transforms/c99979308528e30209801f3c8658212c/transformed/emoji2-1.3.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /home/dhaval/.gradle/caches/8.14.4/transforms/c99979308528e30209801f3c8658212c/transformed/emoji2-1.3.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /home/dhaval/.gradle/caches/8.14.4/transforms/c99979308528e30209801f3c8658212c/transformed/emoji2-1.3.0/AndroidManifest.xml:30:17-75
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] /home/dhaval/.gradle/caches/8.14.4/transforms/807b5fd7756ea7dcc7caf78e62437f78/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] /home/dhaval/.gradle/caches/8.14.4/transforms/807b5fd7756ea7dcc7caf78e62437f78/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] /home/dhaval/.gradle/caches/8.14.4/transforms/807b5fd7756ea7dcc7caf78e62437f78/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:30:17-78
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] /home/dhaval/.gradle/caches/8.14.4/transforms/cf0f59dcc42b7e151bfc1d30a2449e58/transformed/core-1.12.0/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.12.0] /home/dhaval/.gradle/caches/8.14.4/transforms/cf0f59dcc42b7e151bfc1d30a2449e58/transformed/core-1.12.0/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.12.0] /home/dhaval/.gradle/caches/8.14.4/transforms/cf0f59dcc42b7e151bfc1d30a2449e58/transformed/core-1.12.0/AndroidManifest.xml:23:9-81
+permission#com.prakriti.sahayak.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] /home/dhaval/.gradle/caches/8.14.4/transforms/cf0f59dcc42b7e151bfc1d30a2449e58/transformed/core-1.12.0/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.12.0] /home/dhaval/.gradle/caches/8.14.4/transforms/cf0f59dcc42b7e151bfc1d30a2449e58/transformed/core-1.12.0/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.12.0] /home/dhaval/.gradle/caches/8.14.4/transforms/cf0f59dcc42b7e151bfc1d30a2449e58/transformed/core-1.12.0/AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] /home/dhaval/.gradle/caches/8.14.4/transforms/cf0f59dcc42b7e151bfc1d30a2449e58/transformed/core-1.12.0/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.12.0] /home/dhaval/.gradle/caches/8.14.4/transforms/cf0f59dcc42b7e151bfc1d30a2449e58/transformed/core-1.12.0/AndroidManifest.xml:26:22-94
+uses-permission#com.prakriti.sahayak.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] /home/dhaval/.gradle/caches/8.14.4/transforms/cf0f59dcc42b7e151bfc1d30a2449e58/transformed/core-1.12.0/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.12.0] /home/dhaval/.gradle/caches/8.14.4/transforms/cf0f59dcc42b7e151bfc1d30a2449e58/transformed/core-1.12.0/AndroidManifest.xml:26:22-94
+service#androidx.room.MultiInstanceInvalidationService
+ADDED from [androidx.room:room-runtime:2.6.1] /home/dhaval/.gradle/caches/8.14.4/transforms/add9d39128111b34fdffeea49352c09d/transformed/room-runtime-2.6.1/AndroidManifest.xml:24:9-28:63
+	android:exported
+		ADDED from [androidx.room:room-runtime:2.6.1] /home/dhaval/.gradle/caches/8.14.4/transforms/add9d39128111b34fdffeea49352c09d/transformed/room-runtime-2.6.1/AndroidManifest.xml:27:13-37
+	tools:ignore
+		ADDED from [androidx.room:room-runtime:2.6.1] /home/dhaval/.gradle/caches/8.14.4/transforms/add9d39128111b34fdffeea49352c09d/transformed/room-runtime-2.6.1/AndroidManifest.xml:28:13-60
+	android:directBootAware
+		ADDED from [androidx.room:room-runtime:2.6.1] /home/dhaval/.gradle/caches/8.14.4/transforms/add9d39128111b34fdffeea49352c09d/transformed/room-runtime-2.6.1/AndroidManifest.xml:26:13-43
+	android:name
+		ADDED from [androidx.room:room-runtime:2.6.1] /home/dhaval/.gradle/caches/8.14.4/transforms/add9d39128111b34fdffeea49352c09d/transformed/room-runtime-2.6.1/AndroidManifest.xml:25:13-74
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/dhaval/.gradle/caches/8.14.4/transforms/da9ab6fa60b3533031b03552eb3fe872/transformed/profileinstaller-1.3.1/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/dhaval/.gradle/caches/8.14.4/transforms/da9ab6fa60b3533031b03552eb3fe872/transformed/profileinstaller-1.3.1/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/dhaval/.gradle/caches/8.14.4/transforms/da9ab6fa60b3533031b03552eb3fe872/transformed/profileinstaller-1.3.1/AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/dhaval/.gradle/caches/8.14.4/transforms/da9ab6fa60b3533031b03552eb3fe872/transformed/profileinstaller-1.3.1/AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/dhaval/.gradle/caches/8.14.4/transforms/da9ab6fa60b3533031b03552eb3fe872/transformed/profileinstaller-1.3.1/AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/dhaval/.gradle/caches/8.14.4/transforms/da9ab6fa60b3533031b03552eb3fe872/transformed/profileinstaller-1.3.1/AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/dhaval/.gradle/caches/8.14.4/transforms/da9ab6fa60b3533031b03552eb3fe872/transformed/profileinstaller-1.3.1/AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/dhaval/.gradle/caches/8.14.4/transforms/da9ab6fa60b3533031b03552eb3fe872/transformed/profileinstaller-1.3.1/AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/dhaval/.gradle/caches/8.14.4/transforms/da9ab6fa60b3533031b03552eb3fe872/transformed/profileinstaller-1.3.1/AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/dhaval/.gradle/caches/8.14.4/transforms/da9ab6fa60b3533031b03552eb3fe872/transformed/profileinstaller-1.3.1/AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/dhaval/.gradle/caches/8.14.4/transforms/da9ab6fa60b3533031b03552eb3fe872/transformed/profileinstaller-1.3.1/AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/dhaval/.gradle/caches/8.14.4/transforms/da9ab6fa60b3533031b03552eb3fe872/transformed/profileinstaller-1.3.1/AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/dhaval/.gradle/caches/8.14.4/transforms/da9ab6fa60b3533031b03552eb3fe872/transformed/profileinstaller-1.3.1/AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/dhaval/.gradle/caches/8.14.4/transforms/da9ab6fa60b3533031b03552eb3fe872/transformed/profileinstaller-1.3.1/AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/dhaval/.gradle/caches/8.14.4/transforms/da9ab6fa60b3533031b03552eb3fe872/transformed/profileinstaller-1.3.1/AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/dhaval/.gradle/caches/8.14.4/transforms/da9ab6fa60b3533031b03552eb3fe872/transformed/profileinstaller-1.3.1/AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/dhaval/.gradle/caches/8.14.4/transforms/da9ab6fa60b3533031b03552eb3fe872/transformed/profileinstaller-1.3.1/AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/dhaval/.gradle/caches/8.14.4/transforms/da9ab6fa60b3533031b03552eb3fe872/transformed/profileinstaller-1.3.1/AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/dhaval/.gradle/caches/8.14.4/transforms/da9ab6fa60b3533031b03552eb3fe872/transformed/profileinstaller-1.3.1/AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/dhaval/.gradle/caches/8.14.4/transforms/da9ab6fa60b3533031b03552eb3fe872/transformed/profileinstaller-1.3.1/AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/dhaval/.gradle/caches/8.14.4/transforms/da9ab6fa60b3533031b03552eb3fe872/transformed/profileinstaller-1.3.1/AndroidManifest.xml:50:25-92
